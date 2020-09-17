@@ -30,9 +30,11 @@
 ## 工程设置
 
 **1、在工程的 Build Setting 中找到 Other Linker Flags 添加  -ObjC**
-![](docs/assets/images/p1.png)
+
+![flags](https://github.com/gm88tp/Ios-Global-SDK-Demo/raw/master/docs/assets/images/p1.png)
 
 **2、在工程的 Build Setting 中找到 Enable Bitcode  设置成NO**
+
 ![bitcode](https://github.com/gm88tp/Ios-Global-SDK-Demo/raw/master/docs/assets/images/p2.png)
 
 **3、由于iOS 9 改为https，如果您的项目有使用http，可在Info.plist中添加如下代码：**（右键Info.plist用source code打开）
