@@ -45,7 +45,10 @@
 </dict> 
 ```
 
-**4、如有游戏需要推送，请开启推送Capabilities中打开Background Modes（勾选Remote notifications）和Push Notifications**
+**4、如有游戏需要推送，请开启推送Capabilities中打开Background Modes（勾选Remote notifications）和Push Notifications**如下图所示：
+![background](https://github.com/gm88tp/Ios-Global-SDK-Demo/raw/master/docs/assets/images/p3.png)
+
+![push](https://github.com/gm88tp/Ios-Global-SDK-Demo/raw/master/docs/assets/images/p4.png)
 
 **5、Info.plist文件配置，此配置项是为了line，Facebook，Google登录**
 
